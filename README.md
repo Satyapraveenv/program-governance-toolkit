@@ -13,10 +13,10 @@
 After managing **$25M+ in programs** across BFSI, SaaS, and EdTech—and leading teams through digital transformations, platform migrations, and complex enterprise delivery—I've distilled 20 years of delivery leadership into a lightweight, battle-tested toolkit.
 
 This isn't theoretical PMO best practices. These are the frameworks, templates, and scripts I've used to:
-- Keep $100M+ portfolios on track
+- Keep $25M+ in programs on track
 - De-risk enterprise transformations
 - Communicate status to executive teams without drowning in process
-- Scale delivery teams from 5 to 150+ people
+- Scale delivery teams from 7 to 100+ people
 - Ship on time, under budget, with quality intact
 
 The toolkit is **intentionally light**. No bloatware. No Gantt charts. Just the core artifacts that actually drive decision-making and reduce friction in complex programs.
